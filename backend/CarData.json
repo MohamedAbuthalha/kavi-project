@@ -1,0 +1,21 @@
+[
+  {"_id":"0","name":"Sedan A","price":"$20,000","description":"Compact sedan with great fuel efficiency."},
+  {"_id":"1","name":"Sedan B","price":"$22,500","description":"Comfortable midsize sedan with modern features."},
+  {"_id":"2","name":"Sedan C","price":"$24,000","description":"Premium sedan with advanced safety systems."},
+  {"_id":"3","name":"Sedan D","price":"$27,000","description":"Luxury sedan with powerful performance."},
+
+  {"_id":"4","name":"Electric E1","price":"$35,000","description":"Efficient electric hatch with long range."},
+  {"_id":"5","name":"Electric E2","price":"$38,500","description":"Sporty electric with fast charging capability."},
+  {"_id":"6","name":"Electric E3","price":"$42,000","description":"Family-friendly electric SUV with advanced infotainment."},
+  {"_id":"7","name":"Electric E4","price":"$45,000","description":"Premium electric sedan with autopilot features."},
+
+  {"_id":"8","name":"Hatchback H1","price":"$15,500","description":"Small hatchback ideal for city driving."},
+  {"_id":"9","name":"Hatchback H2","price":"$16,800","description":"Stylish hatchback with efficient engine."},
+  {"_id":"10","name":"Hatchback H3","price":"$18,200","description":"Spacious hatchback with flexible cargo space."},
+  {"_id":"11","name":"Hatchback H4","price":"$19,000","description":"Sport hatch with responsive handling."},
+
+  {"_id":"12","name":"SUV S1","price":"$30,000","description":"Compact SUV with all-wheel drive."},
+  {"_id":"13","name":"SUV S2","price":"$33,500","description":"Family SUV with roomy interior."},
+  {"_id":"14","name":"SUV S3","price":"$36,000","description":"Off-road capable SUV with rugged build."},
+  {"_id":"15","name":"SUV S4","price":"$40,000","description":"Luxury SUV with premium amenities."}
+]
